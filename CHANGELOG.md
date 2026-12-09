@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file.
 
+### V 1.1.3
+
+### Added:
+
+1. Link Fix
+
+<hr>
+
 ### V 1.1.2
 
 ### Added:
