@@ -6,7 +6,7 @@ All notable changes to this project will be documented in this file.
 
 ### Added:
 
-1. Link Fix
+1. fixed link in the footer
 
 <hr>
 
@@ -14,9 +14,9 @@ All notable changes to this project will be documented in this file.
 
 ### Added:
 
-1. Adding a win streak to the "Current Ratings" section
-2. Adding a Changelog to the footer
-3. Changing the avatar image display from circular to square
+1. Win streak to the "Current Ratings" section
+2. Changelog to the footer
+3. Changed the avatar image display from circular to square
 4. "Why this score" section lists every signal that lowered the "Fair Play Score" together with the points deducted, so the result is transparent.
 5. Accuracy consistency - very low standard deviation of accuracy combined with a high average accuracy.
 6. Share of games with 95%+ accuracy.
@@ -38,7 +38,7 @@ All notable changes to this project will be documented in this file.
 
 ### Added:
 
-1. Added GitHub and Chess.com graphics to the footer and removed the old style
+1. GitHub and Chess.com graphics to the footer and removed the old style
 
 <hr>
 
@@ -46,7 +46,7 @@ All notable changes to this project will be documented in this file.
 
 ### Added:
 
-1. Changing GUI colors
+1. Changed GUI colors
 
 <hr>
 
