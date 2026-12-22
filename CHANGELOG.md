@@ -6,7 +6,7 @@ All notable changes to this project will be documented in this file.
 
 ### Added:
 
-1. fixed link in the footer
+1. Fixed link in the footer
 
 <hr>
 
